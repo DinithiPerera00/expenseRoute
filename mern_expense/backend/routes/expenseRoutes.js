@@ -1,6 +1,6 @@
 const express = require('express');
 const router = express.Router();
-const {createExpense, getAllExpense, deleteExpenseID, updateExpenseByCategory} = require('../controllers/expense');
+const {createExpense, getAllExpense, deleteExpenseID,updateExpenseByAmount,updateExpenseByNote } = require('../controllers/expense');
 
 router.post('/', createExpense);
 router.get('/', getAllExpense);

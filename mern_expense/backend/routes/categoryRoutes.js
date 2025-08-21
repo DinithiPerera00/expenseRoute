@@ -1,7 +1,7 @@
 const express = require('express');
 const router = express.Router();
-const {createCategotry} = require('../controllers/categoryController');
+const { createCategory } = require('../controllers/categoryController');
 
-router.post('/', createCategory);
+router.post('/',createCategory);
 
 module.exports = router;

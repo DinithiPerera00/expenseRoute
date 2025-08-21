@@ -11,3 +11,5 @@ const createCategory = async (req, res) => {
         res.status(500).json({ message: 'Error creating category', error });
     }
 }
+
+module.exports = {createCategory};

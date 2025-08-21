@@ -67,3 +67,10 @@ const updateExpenseByAmount = async(req,res) =>{
         res.status(500).json({ message: "Error updating expense", error });
     }
 }
+module.exports = {
+    createExpense,
+    getAllExpense,
+    deleteExpenseID,
+    updateExpenseByNote,
+    updateExpenseByAmount
+};
